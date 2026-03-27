@@ -1,0 +1,7 @@
+﻿encode_16.mkv | Size: 40.39 MB | SSIM: 0.945160 | PSNR: 32.605132
+encode_18.mkv | Size: 29.56 MB | SSIM: 0.944434 | PSNR: 32.588641
+encode_20.mkv | Size: 20.17 MB | SSIM: 0.943297 | PSNR: 32.562401
+encode_22.mkv | Size: 13.09 MB | SSIM: 0.941629 | PSNR: 32.521392
+encode_grain.mkv | Size: 43.8 MB | SSIM: 0.944713 | PSNR: 32.597670
+encode_noflag.mkv | Size: 29.56 MB | SSIM: 0.944434 | PSNR: 32.588641
+encode_opengop.mkv | Size: 29.54 MB | SSIM: 0.944455 | PSNR: 32.589176
